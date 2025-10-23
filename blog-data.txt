@@ -1,0 +1,374 @@
+<page>
+  <title>Introducción a la norma ISO/IEC 27001</title>
+  <url>https://www.iso.org/isoiec-27001-information-security.html</url>
+  <content>
+La norma ISO/IEC 27001 es el estándar internacional más reconocido para la gestión de la seguridad de la información. 
+Define los requisitos para establecer, implementar, mantener y mejorar un Sistema de Gestión de Seguridad de la Información (SGSI) dentro del contexto de la organización. 
+
+Su propósito principal es proteger la confidencialidad, integridad y disponibilidad de la información mediante un enfoque basado en la gestión de riesgos. 
+
+Implementar ISO 27001 permite a las organizaciones identificar amenazas, evaluar vulnerabilidades y aplicar controles que mitiguen los riesgos de ciberseguridad. 
+El estándar se aplica a organizaciones de cualquier tamaño o sector, tanto públicas como privadas. 
+
+La norma forma parte de la familia ISO/IEC 27000, que incluye estándares complementarios como ISO 27002 (controles de seguridad), ISO 27005 (gestión de riesgos) e ISO 27017 (seguridad en servicios en la nube). 
+  </content>
+</page>
+
+<page>
+  <title>Contexto y alcance del Sistema de Gestión de Seguridad de la Información</title>
+  <url>https://www.bsigroup.com/es-ES/iso-27001-seguridad-de-la-informacion/</url>
+  <content>
+Antes de implementar ISO/IEC 27001, una organización debe definir claramente el contexto en el que opera y el alcance del SGSI. 
+Esto implica analizar factores internos y externos que pueden afectar la seguridad de la información, como la cultura organizacional, el entorno regulatorio, las partes interesadas y la tecnología utilizada.
+
+El alcance debe especificar qué activos, ubicaciones, procesos y sistemas estarán cubiertos por el SGSI. 
+Por ejemplo, una empresa puede decidir aplicar la norma solo a su departamento de TI o extenderla a toda la organización.
+
+El contexto organizacional también considera las expectativas de las partes interesadas (clientes, empleados, proveedores, reguladores, etc.) en relación con la seguridad y la privacidad de la información. 
+Definir correctamente este alcance es crucial, ya que determinará los controles necesarios y la estrategia de seguridad a seguir.
+  </content>
+</page>
+
+<page>
+  <title>Estructura de alto nivel (HLS) de ISO/IEC 27001</title>
+  <url>https://www.iso.org/management-system-standards.html</url>
+  <content>
+La ISO/IEC 27001 utiliza la Estructura de Alto Nivel (HLS, High-Level Structure), común a todas las normas ISO modernas, como ISO 9001 (calidad) o ISO 14001 (medio ambiente). 
+Esto permite una integración más fácil entre sistemas de gestión.
+
+La HLS está compuesta por los siguientes capítulos:
+1. Alcance
+2. Referencias normativas
+3. Términos y definiciones
+4. Contexto de la organización
+5. Liderazgo
+6. Planificación
+7. Apoyo
+8. Operación
+9. Evaluación del desempeño
+10. Mejora continua
+
+Cada cláusula establece requisitos específicos para construir un SGSI eficaz, desde el liderazgo de la dirección hasta el seguimiento y mejora de los controles. 
+Esta estructura permite mantener coherencia y compatibilidad con otras normas, facilitando la integración de sistemas.
+  </content>
+</page>
+
+<page>
+  <title>Evaluación y tratamiento de riesgos de seguridad de la información</title>
+  <url>https://www.iso.org/standard/54534.html</url>
+  <content>
+Uno de los pilares de ISO 27001 es la gestión de riesgos. 
+El estándar exige identificar los riesgos que amenazan la confidencialidad, integridad y disponibilidad de la información, evaluarlos en función de su probabilidad e impacto, y definir medidas para tratarlos.
+
+El proceso incluye:
+1. Identificación de activos de información (datos, sistemas, personas, infraestructura).
+2. Identificación de amenazas y vulnerabilidades asociadas.
+3. Evaluación de los riesgos.
+4. Definición del tratamiento: evitar, mitigar, transferir o aceptar el riesgo.
+
+El resultado debe documentarse en un informe de evaluación de riesgos y un plan de tratamiento de riesgos (PTR), que detalla los controles seleccionados (principalmente del Anexo A). 
+Una correcta gestión de riesgos asegura que los recursos se enfoquen en los puntos más críticos de la organización.
+  </content>
+</page>
+
+<page>
+  <title>Política de seguridad de la información</title>
+  <url>https://www.iso.org/isoiec-27001-information-security.html</url>
+  <content>
+La política de seguridad de la información es el documento fundamental del SGSI, aprobado por la alta dirección, que establece la dirección estratégica y los principios de seguridad dentro de la organización. 
+
+Debe incluir:
+- El compromiso con la mejora continua del sistema.
+- La definición de responsabilidades y roles.
+- Los objetivos generales de seguridad.
+- Los mecanismos para garantizar el cumplimiento de la normativa vigente.
+
+Además, debe comunicarse a todo el personal y estar disponible para las partes interesadas. 
+Esta política sirve como guía para todas las actividades del SGSI y debe revisarse periódicamente para asegurar su vigencia y adecuación frente a los cambios tecnológicos o del entorno. 
+
+Una política clara fomenta la cultura de seguridad y establece un marco para el cumplimiento de los objetivos de protección de la información.
+  </content>
+</page>
+
+<page>
+  <title>Liderazgo y compromiso en la implementación del SGSI</title>
+  <url>https://www.iso.org/isoiec-27001-information-security.html</url>
+  <content>
+El liderazgo es un elemento esencial en la implementación exitosa de un Sistema de Gestión de Seguridad de la Información (SGSI). 
+La alta dirección debe demostrar su compromiso mediante la asignación de recursos, la definición de responsabilidades y la integración de los objetivos de seguridad dentro de la estrategia organizacional.
+
+ISO 27001 requiere que la dirección:
+- Establezca políticas claras y comunique la importancia de la seguridad de la información.
+- Asegure la alineación entre el SGSI y los objetivos estratégicos de la organización.
+- Promueva la mejora continua del sistema.
+- Asigne funciones y responsabilidades a los líderes de seguridad, como el CISO o responsable del SGSI.
+
+El liderazgo visible y activo fortalece la cultura de seguridad, motiva al personal y garantiza que el sistema sea sostenible a largo plazo. 
+Sin la participación de la dirección, los controles tienden a implementarse de forma aislada, sin un enfoque estratégico.
+  </content>
+</page>
+
+<page>
+  <title>Planificación y objetivos de seguridad de la información</title>
+  <url>https://www.iso.org/obp/ui#iso:std:iso-iec:27001:ed-3:v1:en</url>
+  <content>
+En la fase de planificación, la organización debe establecer objetivos de seguridad claros, medibles y coherentes con la política general. 
+Estos objetivos deben derivarse del análisis de riesgos y reflejar las necesidades reales del negocio.
+
+Los pasos incluyen:
+1. Determinar los riesgos y oportunidades.
+2. Definir objetivos de seguridad específicos (por ejemplo: reducir incidentes de phishing, mejorar la protección de datos personales, implementar cifrado en toda la red).
+3. Planificar cómo alcanzarlos, asignando responsables, recursos y plazos.
+
+La norma también requiere la elaboración de un Plan de Tratamiento de Riesgos, que detalle qué controles del Anexo A se aplicarán y cómo se integrarán en los procesos. 
+Una planificación adecuada asegura que las medidas de seguridad sean proporcionales al riesgo y alineadas con la estrategia corporativa.
+  </content>
+</page>
+
+<page>
+  <title>Apoyo y recursos del Sistema de Gestión de Seguridad de la Información</title>
+  <url>https://www.bsigroup.com/es-ES/iso-27001-seguridad-de-la-informacion/</url>
+  <content>
+El éxito del SGSI depende del apoyo adecuado de la organización. 
+La cláusula 7 de la norma ISO/IEC 27001 establece que deben asignarse los recursos necesarios para implementar, mantener y mejorar el sistema.
+
+Esto incluye:
+- Recursos humanos calificados (expertos en seguridad, auditores internos, responsables de TI).
+- Recursos tecnológicos (herramientas de monitoreo, antivirus, firewalls, sistemas de backup).
+- Recursos financieros para formación, certificación y consultoría.
+
+Además, la organización debe garantizar que la información documentada del SGSI esté disponible y protegida adecuadamente. 
+El apoyo organizacional también abarca la asignación de presupuesto y la sensibilización del personal respecto a la importancia de proteger los activos de información.
+  </content>
+</page>
+
+<page>
+  <title>Competencia, formación y concienciación del personal</title>
+  <url>https://www.iso27001security.com/html/27001.html</url>
+  <content>
+El factor humano es uno de los elementos más críticos en la seguridad de la información. 
+Por ello, ISO 27001 exige que el personal que participe en el SGSI posea las competencias necesarias y reciba formación continua.
+
+Las organizaciones deben:
+- Identificar las competencias requeridas para cada rol de seguridad.
+- Proporcionar capacitación y sensibilización sobre amenazas, políticas y procedimientos.
+- Evaluar la eficacia de la formación impartida.
+- Promover la concienciación sobre el phishing, ingeniería social, uso seguro de contraseñas, entre otros.
+
+Una cultura de seguridad sólida depende del conocimiento y compromiso de todos los empleados, no solo del departamento de TI. 
+El entrenamiento periódico reduce significativamente los errores humanos, una de las principales causas de incidentes de seguridad.
+  </content>
+</page>
+
+<page>
+  <title>Comunicación y documentación en el SGSI</title>
+  <url>https://www.iso.org/standard/54534.html</url>
+  <content>
+La comunicación efectiva es esencial para el funcionamiento del SGSI. 
+ISO 27001 requiere establecer procesos para asegurar que la información relevante se comunique internamente (entre niveles y funciones) y externamente (con partes interesadas, clientes, auditores, etc.).
+
+Asimismo, la documentación del sistema debe incluir:
+- La política de seguridad.
+- El alcance del SGSI.
+- El procedimiento de evaluación de riesgos.
+- El plan de tratamiento de riesgos.
+- Registros de auditorías, revisiones y acciones correctivas.
+
+Toda la información documentada debe controlarse para garantizar su integridad, confidencialidad y disponibilidad. 
+El uso de sistemas de gestión documental o herramientas de control de versiones facilita la trazabilidad y actualización continua de los documentos del SGSI.
+  </content>
+</page>
+
+<page>
+  <title>Evaluación y tratamiento del riesgo en ISO 27001</title>
+  <url>https://www.iso.org/isoiec-27005-information-security.html</url>
+  <content>
+La gestión del riesgo es el núcleo del SGSI. ISO/IEC 27001 exige que la organización establezca un proceso sistemático para identificar, analizar, evaluar y tratar los riesgos que puedan afectar la confidencialidad, integridad y disponibilidad de la información.
+
+Este proceso se apoya en la norma ISO/IEC 27005, que ofrece directrices detalladas para la gestión del riesgo de seguridad de la información. Los pasos fundamentales incluyen:
+1. Identificación de activos (datos, sistemas, personas, procesos, infraestructura).
+2. Identificación de amenazas y vulnerabilidades asociadas a cada activo.
+3. Evaluación del impacto y la probabilidad de ocurrencia.
+4. Determinación del nivel de riesgo y priorización de medidas.
+5. Definición del plan de tratamiento (aceptar, evitar, transferir o mitigar).
+
+El resultado de esta evaluación orienta la selección de controles del Anexo A, asegurando que las medidas implementadas sean proporcionales y relevantes.
+  </content>
+</page>
+
+<page>
+  <title>El Anexo A de ISO 27001: estructura y propósito</title>
+  <url>https://www.iso.org/standard/82875.html</url>
+  <content>
+El Anexo A de la norma ISO/IEC 27001:2022 contiene un conjunto de 93 controles de seguridad agrupados en cuatro dominios:
+1. Controles organizacionales (37)
+2. Controles de personas (8)
+3. Controles físicos (14)
+4. Controles tecnológicos (34)
+
+Estos controles proporcionan un marco de referencia para mitigar riesgos identificados en el análisis de seguridad. 
+El Anexo A no debe considerarse una lista obligatoria, sino una guía para seleccionar medidas aplicables al contexto de cada organización.
+
+Entre los cambios de la versión 2022 destaca la reducción de 114 a 93 controles y la introducción de 11 nuevos, relacionados con la seguridad en la nube, el uso de inteligencia artificial y la gestión de identidad digital.
+
+La norma ISO/IEC 27002:2022 amplía cada control del Anexo A, ofreciendo explicaciones, objetivos y ejemplos de implementación práctica.
+  </content>
+</page>
+
+<page>
+  <title>Controles organizacionales del Anexo A</title>
+  <url>https://advisera.com/27001academy/es/que-es-el-anexo-a-de-iso-27001/</url>
+  <content>
+Los controles organizacionales establecen la base de la gestión y gobernanza de la seguridad de la información. 
+Incluyen políticas, roles, responsabilidades, gestión de proveedores, cumplimiento legal y continuidad del negocio.
+
+Algunos controles clave son:
+- A.5: Políticas de seguridad de la información.
+- A.6: Organización de la seguridad de la información.
+- A.8: Gestión de activos de información.
+- A.9: Control de acceso.
+- A.10: Cifrado de información.
+- A.15: Relaciones con proveedores.
+- A.17: Continuidad del negocio y gestión de incidentes.
+
+Estos controles garantizan que la seguridad esté integrada en la estructura organizativa y que los procesos se mantengan bajo supervisión constante. 
+La documentación y auditoría periódica son esenciales para demostrar conformidad y mejora continua.
+  </content>
+</page>
+
+<page>
+  <title>Controles de personas y seguridad física</title>
+  <url>https://nqa.com/es-mx/certificacion/estandares/iso-27001</url>
+  <content>
+Los controles de personas del Anexo A están orientados a minimizar el riesgo derivado del factor humano. 
+Estos controles incluyen:
+- A.6.1: Revisión de antecedentes antes de la contratación.
+- A.6.2: Términos y condiciones de empleo que contemplen la seguridad.
+- A.6.3: Capacitación y concienciación.
+- A.6.4: Disciplina y gestión de incumplimientos.
+- A.6.5: Responsabilidades después de la finalización del empleo.
+
+La seguridad física, por otro lado, busca proteger los activos tangibles contra amenazas como robo, incendio o acceso no autorizado. 
+Incluye controles como:
+- A.7.1: Seguridad en áreas físicas y perimetrales.
+- A.7.2: Control de acceso físico.
+- A.7.3: Protección contra amenazas ambientales.
+- A.7.4: Mantenimiento de equipos y eliminación segura.
+
+Estos controles son esenciales para prevenir daños materiales, fugas de información y sabotajes.
+  </content>
+</page>
+
+<page>
+  <title>Controles tecnológicos y relación con ISO 27002</title>
+  <url>https://www.iso27001security.com/html/27002.html</url>
+  <content>
+Los controles tecnológicos del Anexo A son los más extensos y abarcan medidas técnicas de protección de la información. 
+ISO/IEC 27002:2022 proporciona detalles prácticos sobre su implementación.
+
+Ejemplos de controles tecnológicos incluyen:
+- A.8.1: Controles de identidad y autenticación.
+- A.8.2: Gestión de privilegios.
+- A.8.3: Seguridad en las redes.
+- A.8.9: Monitoreo y registro de eventos.
+- A.8.10: Protección contra malware.
+- A.8.11: Cifrado y protección de datos en tránsito y en reposo.
+- A.8.16: Seguridad en aplicaciones y APIs.
+- A.8.23: Protección de la información en entornos en la nube.
+
+Estos controles permiten reducir vulnerabilidades técnicas, prevenir accesos indebidos y garantizar la trazabilidad de los incidentes. 
+La norma ISO/IEC 27002 sirve como guía complementaria al Anexo A, explicando cómo aplicar cada control y cómo adaptarlo al tamaño y complejidad de la organización.
+  </content>
+</page>
+
+<page>
+  <title>Relación de ISO 27001 con otras normas ISO</title>
+  <url>https://www.iso.org/management-system-standards.html</url>
+  <content>
+La norma ISO/IEC 27001 utiliza la estructura de alto nivel (HLS) común a las normas de sistemas de gestión ISO, lo que facilita su integración con otras normas, como:
+
+- ISO 9001: Gestión de la calidad.  
+- ISO 14001: Gestión ambiental.  
+- ISO 22301: Continuidad del negocio.  
+- ISO/IEC 20000-1: Gestión de servicios de TI.  
+- ISO/IEC 27701: Gestión de la privacidad y protección de datos personales.  
+- ISO 31000: Gestión del riesgo.  
+
+Esta compatibilidad permite a las organizaciones desarrollar un sistema de gestión integrado (SGI), optimizando recursos, evitando duplicidad documental y fortaleciendo el cumplimiento normativo.
+
+Por ejemplo, la relación entre ISO 27001 y 27701 es particularmente estrecha, ya que esta última amplía el SGSI para incluir controles de privacidad, alineados con regulaciones como el GDPR.  
+Integrar 27001 con 22301 también mejora la capacidad de recuperación ante desastres y ciberataques.
+  </content>
+</page>
+
+<page>
+  <title>Auditorías internas y mejora continua del SGSI</title>
+  <url>https://www.bsigroup.com/es-ES/iso-27001-seguridad-de-la-informacion/</url>
+  <content>
+La norma ISO/IEC 27001 requiere que las organizaciones realicen auditorías internas periódicas para verificar la eficacia del Sistema de Gestión de Seguridad de la Información (SGSI).  
+Estas auditorías deben ser objetivas, planificadas y documentadas, y su objetivo es detectar desviaciones, no conformidades y oportunidades de mejora.
+
+El proceso de auditoría sigue los principios de ISO 19011, incluyendo:
+- Planificación y alcance de la auditoría.  
+- Revisión de la documentación del SGSI.  
+- Entrevistas y verificación de evidencias.  
+- Identificación de hallazgos y redacción del informe.  
+- Seguimiento de acciones correctivas.  
+
+La mejora continua se basa en el ciclo **PDCA (Plan-Do-Check-Act)**, asegurando que las políticas y controles se mantengan actualizados frente a nuevos riesgos, cambios tecnológicos o incidentes recientes.
+  </content>
+</page>
+
+<page>
+  <title>Beneficios de implementar ISO/IEC 27001</title>
+  <url>https://advisera.com/27001academy/es/beneficios-de-implementar-iso-27001/</url>
+  <content>
+La adopción de la norma ISO/IEC 27001 ofrece beneficios tangibles y estratégicos para las organizaciones de todos los tamaños:
+
+1. **Protección integral de la información:** garantiza la confidencialidad, integridad y disponibilidad de los activos informacionales.  
+2. **Cumplimiento legal y normativo:** ayuda a cumplir leyes de protección de datos como GDPR o la Ley 1581 de 2012 (Colombia).  
+3. **Reducción de riesgos y pérdidas económicas:** minimiza incidentes de ciberseguridad y tiempo de inactividad.  
+4. **Ventaja competitiva:** mejora la reputación y confianza de clientes, inversionistas y socios comerciales.  
+5. **Optimización de procesos internos:** promueve la eficiencia y la gestión estructurada de TI.  
+6. **Facilita la certificación internacional:** demuestra compromiso con las mejores prácticas de seguridad.  
+
+Además, las organizaciones certificadas suelen experimentar mejoras en su cultura de seguridad, resiliencia tecnológica y sostenibilidad operativa.
+  </content>
+</page>
+
+<page>
+  <title>Riesgos de no implementar ISO 27001</title>
+  <url>https://www.iso27001security.com/html/27001.html</url>
+  <content>
+No implementar ISO/IEC 27001 puede exponer a la organización a graves consecuencias, tanto técnicas como legales:
+
+- **Brechas de seguridad y pérdida de datos:** la ausencia de controles formales facilita ciberataques, robos de información y fugas internas.  
+- **Incumplimiento normativo:** se pueden generar sanciones por violación de leyes de protección de datos o contratos con terceros.  
+- **Pérdida de confianza:** los clientes y socios comerciales perciben falta de madurez en seguridad, afectando la reputación corporativa.  
+- **Interrupción de operaciones:** la falta de continuidad ante desastres o incidentes puede detener completamente las actividades empresariales.  
+- **Costos ocultos:** los incidentes de seguridad generan gastos imprevistos en recuperación, consultoría, sanciones y litigios.  
+
+Adicionalmente, en sectores como el financiero, educativo o gubernamental, la ausencia de un SGSI puede impedir la participación en licitaciones o alianzas estratégicas.
+  </content>
+</page>
+
+<page>
+  <title>Casos prácticos y ejemplos de aplicación de ISO 27001</title>
+  <url>https://www.iso.org/news/ref2803.html</url>
+  <content>
+Numerosas organizaciones han implementado ISO/IEC 27001 para fortalecer su seguridad de la información y cumplir con requisitos internacionales.
+
+**Ejemplo 1: Banco Itaú (Brasil)**  
+Implementó un SGSI certificado ISO 27001 para proteger la información de sus clientes y cumplir con regulaciones del Banco Central. Esto redujo incidentes de fraude digital en un 35% en dos años.
+
+**Ejemplo 2: Universidad de Chile**  
+Adoptó ISO 27001 en sus sistemas académicos y administrativos para mejorar la protección de datos personales de estudiantes y docentes. Además, integró la norma con ISO 22301 para garantizar continuidad operativa ante ataques de ransomware.
+
+**Ejemplo 3: Empresa agrícola Agrosur (Colombia)**  
+Usó ISO 27001 para asegurar datos de sensores IoT y sistemas de monitoreo en sus cultivos. Esto mejoró la trazabilidad, redujo vulnerabilidades en la nube y permitió la integración con ISO 9001.
+
+Estos casos demuestran que ISO/IEC 27001 no solo es una norma técnica, sino una herramienta estratégica para la sostenibilidad y confianza digital.
+  </content>
+</page>
+
+creando archivo de ejemplo
